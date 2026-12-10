@@ -60,3 +60,83 @@ a {
 
 
 /* === Page Inscription (joueur 3) === */
+
+body {
+  margin: 0;
+  background: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: var(--police-texte);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--police-titres);
+}
+
+a {
+  color: var(--couleur-accent);
+}
+
+.bouton {
+  display: inline-block;
+  background: var(--couleur-principale);
+  color: #FFFFFF;
+  padding: 12px 24px;
+  border-radius: var(--arrondi);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.carte {
+  background: var(--couleur-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--arrondi);
+  padding: var(--espace);
+}
+
+/* === Barre de navigation (commune) === */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--espace);
+  padding: 12px 40px;
+  border-bottom: 1px solid var(--couleur-bordure);
+}
+
+.navbar-logo img {
+  display: block;
+  height: 60px;
+}
+
+.navbar-liens {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px;
+}
+
+.navbar-liens a:not(.bouton) {
+  color: var(--couleur-texte-doux);
+  text-decoration: none;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.navbar-liens a:not(.bouton):hover {
+  color: var(--couleur-texte);
+}
+
+.navbar-liens a.actif {
+  color: var(--couleur-texte);
+  border-bottom-color: var(--couleur-principale);
+}
+
+/* === Page Accueil (joueur 1) === */
+
+
+/* === Page Jeux (joueur 2) === */
+
+
+/* === Page Inscription (joueur 3) === */
