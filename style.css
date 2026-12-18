@@ -259,9 +259,17 @@ a {
   font-size: 1.4rem;
 }
 
-.lot_1 .lot_rang { color: #F5B84B; }
-.lot_2 .lot_rang { color: var(--couleur-texte); }
-.lot_3 .lot_rang { color: #E8A27A; }
+.lot_1 .lot_rang {
+  color: #F5B84B;
+}
+
+.lot_2 .lot_rang {
+  color: var(--couleur-texte);
+}
+
+.lot_3 .lot_rang {
+  color: #E8A27A;
+}
 
 /* --- Arbre du tournoi --- */
 .arbre {
@@ -512,5 +520,95 @@ a {
 
   .deux-champs .champ {
     flex: 1;
+  }
+}
+
+.carte {
+  background-color: #181a2f;
+  border: 1px solid #262944;
+  border-radius: 16px;
+  padding: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  color: #9a9cb5;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+th,
+td {
+  padding: 12px 0;
+  border-bottom: 1px solid #262944;
+}
+
+.prix {
+  color: #2dd4bf;
+  font-weight: bold;
+}
+
+.page-inscription {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.formulaire {
+  flex: 2;
+}
+
+.colonne-infos {
+  flex: 1;
+}
+
+.colonne-infos .carte {
+  margin-bottom: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  color: #9a9cb5;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+th,
+td {
+  padding: 12px 0;
+  border-bottom: 1px solid #252842;
+}
+
+.prix {
+  color: #2dd4bf;
+  font-weight: bold;
+}
+
+.plan {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.plan iframe {
+  width: 100%;
+  height: 250px;
+  border: none;
+  display: block;
+
+}
+
+@media (max-width: 768px) {
+  .page-inscription {
+    flex-direction: column;
   }
 }

@@ -5,10 +5,131 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
-  <title>Inscription 1pact tournoi</title>
+  <title>Inscription - 1PACT Tournament</title>
 </head>
 
 <body>
+
+  <header class="navbar">
+    <a href="index.html" class="navbar-logo">
+      <img src="Img/logo-1pact.png" alt="1PACT Tournament">
+    </a>
+    <nav class="navbar-liens">
+      <a href="index.html">Accueil</a>
+      <a href="jeux.html">Jeux et Planning</a>
+      <a href="inscription.html" class="actif" aria-current="page">Inscription</a>
+      <a href="inscription.html" class="bouton">S'inscrire</a>
+    </nav>
+  </header>
+  <section class="entete-page">
+    <h1>Inscription et infos pratiques</h1>
+    <p>Inscris ton équipe, consulte les tarifs et prépare ta venue.</p>
+  </section>
+
+  <main class="page-inscription">
+    <form class="carte formulaire">
+      <h2>Inscrire mon équipe</h2>
+
+
+      <div class="champ">
+        <label for="equipe">Nom de l'équipe *</label>
+        <input type="text" id="equipe" class="saisie" placeholder="Ex. : Les Winners" required>
+      </div>
+      <div class="champ">
+        <label for="equipe">Nom de l'équipe *</label>
+        <input type="text" id="equipe" class="saisie" placeholder="Ex. : Les Winners" required>
+      </div>
+
+      <div class="deux-champs">
+        <div class="champ">
+          <label for="jeu">Jeu *</label>
+          <select id="jeu" class="saisie" required>
+            <option value="">Choisir un jeu</option>
+            <option>FIFA</option>
+            <option>Call of Duty</option>
+            <option>League of Legends</option>
+            <option>NBA 2K</option>
+          </select>
+        </div>
+        <div class="champ">
+          <label for="email">Email du capitaine *</label>
+          <input type="email" id="email" class="saisie" placeholder="capitaine@exemple.fr" required>
+        </div>
+      </div>
+      <div class="cadre-joueurs">
+        <p class="titre-cadre">Pseudos des joueurs</p>
+        <div class="ligne-joueur">
+          <label for="joueur1">Joueur 1</label>
+          <input type="text" id="joueur1" class="saisie" placeholder="Pseudo" required>
+        </div>
+        <div class="ligne-joueur">
+          <label for="joueur2">Joueur 2</label>
+          <input type="text" id="joueur2" class="saisie" placeholder="Pseudo" required>
+        </div>
+        <div class="ligne-joueur">
+          <label for="joueur3">Joueur 3</label>
+          <input type="text" id="joueur3" class="saisie" placeholder="Pseudo" required>
+        </div>
+        <div class="ligne-joueur">
+          <label for="joueur4">Joueur 4</label>
+          <input type="text" id="joueur4" class="saisie" placeholder="Pseudo" required>
+        </div>
+        <div class="ligne-joueur">
+          <label for="joueur5">Joueur 5</label>
+          <input type="text" id="joueur5" class="saisie" placeholder="Pseudo" required>
+        </div>
+      </div>
+
+      <div class="case-reglement">
+        <input type="checkbox" id="reglement" required>
+        <label for="reglement">J'accepte le <a href="jeux.html">règlement du tournoi</a>
+          *</label>
+      </div>
+
+      <button type="submit" class="bouton">Valider l'inscription</button>
+      <p class="petit">* Champs obligatoires</p>
+    </form>
+
+    <aside class="colonne-infos">
+      <div class="carte">
+        <h2>Tarifs</h2>
+        <table>
+          <tr>
+            <th>Billet</th>
+            <th>1 jour</th>
+            <th>2 jours</th>
+          </tr>
+          <tr>
+            <td>Joueur</td>
+            <td class="prix">10€</td>
+            <td class="prix">15€</td>
+          </tr>
+          <tr>
+            <td>Spectateur</td>
+            <td class="prix">5€</td>
+            <td class="prix">8€</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="carte">
+        <h2>Infos pratiques</h2>
+        <p><strong>Adresse :</strong> 10 Boulevard de la république, 06400 Cannes</p>
+        <p><strong>Horaires :</strong> samedi et dimanche, de 9h à 19h</p>
+        <div class="plan">
+          <iframe src="https://www.google.com/maps?q=10+boulevard+de+la+République+06400+Cannes&output=embed"
+            title="Plan d'accès au tournoi" loading="lazy"></iframe>
+        </div>
+        <h3>Matériel à apporter</h3>
+        <ul>
+          <li>Clavier, souris et casque</li>
+          <li>Une pièce d'identité</li>
+          <li>Une autorisation parentale pour les mineurs</li>
+
+        </ul>
+      </div>
+    </aside>
+  </main>
   <footer class="footer">
     <p>© 2027 IMPACT – Projet BTS SIO</p>
     <nav>
@@ -17,103 +138,6 @@
       <a href="inscription.html">Inscription</a>
     </nav>
   </footer>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Inscription - 1PACT Tournament</title>
-  <link rel="stylesheet" href="/style.css">
-  </head>
-
-  <body>
-
-
-    <header class="navbar">
-      <a href="index.html" class="navbar-logo">
-        <img src="Img/logo-1pact.png" alt="1PACT Tournament">
-      </a>
-      <nav class="navbar-liens">
-        <a href="index.html">Accueil</a>
-        <a href="jeux.html">Jeux et Planning</a>
-        <a href="inscription.html" class="actif" aria-current="page">Inscription</a>
-        <a href="inscription.html" class="bouton">S'inscrire</a>
-      </nav>
-    </header>
-
-    <body>
-      <main class="page-inscription">
-        <form class="carte formulaire">
-          <h2>Inscrire mon équipe</h2>
-
-          <div class="champ">
-            <label for="equipe">Nom de l'équipe *</label>
-            <input type="text" id="equipe" class="saisie" placeholder="Ex. : Les Pixels Fous" required>
-            </head>
-
-            <body>
-              <main class="page-inscription">
-                <form class="carte formulaire">
-                  <h2>Inscrire mon équipe</h2>
-
-                  <div class="champ">
-                    <label for="equipe">Nom de l'équipe *</label>
-                    <input type="text" id="equipe" class="saisie" placeholder="Ex. : Les Pixels Fous" required>
-                  </div>
-
-                  <div class="deux-champs">
-                    <div class="champ">
-                      <label for="jeu">Jeu *</label>
-                      <select id="jeu" class="saisie" required>
-                        <option value="">Choisir un jeu</option>
-                        <option>FIFA</option>
-                        <option>Call of Duty</option>
-                        <option>League of Legends</option>
-                        <option>NBA 2K</option>
-                      </select>
-                    </div>
-                    <div class="champ">
-                      <label for="email">Email du capitaine *</label>
-                      <input type="email" id="email" class="saisie" placeholder="capitaine@exemple.fr" required>
-                    </div>
-                  </div>
-                  <div class="cadre-joueurs">
-                    <p class="titre-cadre">Pseudos des joueurs</p>
-                    <div class="ligne-joueur">
-                      <label for="joueur1">Joueur 1</label>
-                      <input type="text" id="joueur1" class="saisie" placeholder="Pseudo" required>
-                    </div>
-                    <div class="ligne-joueur">
-                      <label for="joueur2">Joueur 2</label>
-                      <input type="text" id="joueur2" class="saisie" placeholder="Pseudo" required>
-                    </div>
-                    <div class="ligne-joueur">
-                      <label for="joueur3">Joueur 3</label>
-                      <input type="text" id="joueur3" class="saisie" placeholder="Pseudo" required>
-                    </div>
-                    <div class="ligne-joueur">
-                      <label for="joueur4">Joueur 4</label>
-                      <input type="text" id="joueur4" class="saisie" placeholder="Pseudo" required>
-                    </div>
-                    <div class="ligne-joueur">
-                      <label for="joueur5">Joueur 5</label>
-                      <input type="text" id="joueur5" class="saisie" placeholder="Pseudo" required>
-                    </div>
-                  </div>
-
-                  <div class="case-reglement">
-                    <input type="checkbox" id="reglement" required>
-                    <label for="reglement">J'accepte le <a href="jeux.html">règlement du tournoi</a>
-                      *</label>
-                  </div>
-
-                  <button type="submit" class="bouton">Valider l'inscription</button>
-                  <p class="petit">* Champs obligatoires</p>
-                </form>
-
-                <aside class="colonne-infos">
-                </aside>
-              </main>
-
-
-
-            </body>
+</body>
 
 </html>
