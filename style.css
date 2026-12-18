@@ -62,7 +62,7 @@ a {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  align-items: center;
+  align-items: end;
   background-color: #171A2E;
   color: #A7ABC4;
 
