@@ -530,29 +530,6 @@ a {
   padding: 30px;
 }
 
-table {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-th {
-  text-align: left;
-  color: #9a9cb5;
-  font-size: 14px;
-  font-weight: normal;
-}
-
-th,
-td {
-  padding: 12px 0;
-  border-bottom: 1px solid #262944;
-}
-
-.prix {
-  color: #2dd4bf;
-  font-weight: bold;
-}
-
 .page-inscription {
   display: flex;
   gap: 40px;
@@ -611,4 +588,28 @@ td {
   .page-inscription {
     flex-direction: column;
   }
+}
+
+.faq {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.faq details {
+  background-color: #171a2e;
+  border: 1px solid #252842;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+.faq summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.faq details p {
+  margin-bottom: 0;
+  color: #9a9cb5;
 }
